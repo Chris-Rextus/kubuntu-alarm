@@ -1,0 +1,2 @@
+[console_scripts]
+kubuntu-alarm = alarm.main:run
